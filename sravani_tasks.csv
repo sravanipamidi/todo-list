@@ -1,0 +1,7 @@
+ID,Description,Due,Priority,Category,Notes,Completed,Starred
+1,Meditation,2026-05-08 04:00,Medium,Wellness,Doing this for 30mins,0,0
+2,Exercise,2026-05-08 04:30,Medium,Wellness,For 15mins,0,0
+3,Breathing Exercise,2026-05-08 05:00,Medium,,For 10mins,0,0
+4,Reading Book,2026-05-08 05:30,Medium,Mental Health,For 30mins,1,0
+5,Walking,2026-05-08 06:00,Medium,Physical Health,Upto 10000 steps in 30 mins,0,0
+6,Learn about Git and Github,2026-05-08 06:30,High,Work,Through video source,0,1
